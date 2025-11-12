@@ -1,0 +1,2 @@
+# ohtu-projekti
+Ohjelmistotuotantotokurssin miniprojekti
